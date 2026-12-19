@@ -16,13 +16,13 @@ export type Plan = {
 };
 
 export const plans: Plan[] = [
-  { id: '3h', priceUsd: 0.15, priceRub: 10, durationHours: 3, durationDays: null, sortOrder: 1 },
-  { id: '6h', priceUsd: 0.2, priceRub: 15, durationHours: 6, durationDays: null, sortOrder: 2 },
-  { id: '12h', priceUsd: 0.45, priceRub: 38, durationHours: 12, durationDays: null, sortOrder: 3 },
-  { id: '1d', priceUsd: 0.7, priceRub: 55, durationHours: null, durationDays: 1, sortOrder: 4 },
-  { id: '7d', priceUsd: 4.5, priceRub: 350, durationHours: null, durationDays: 7, sortOrder: 5 },
-  { id: '14d', priceUsd: 6.8, priceRub: 539, durationHours: null, durationDays: 14, sortOrder: 6 },
-  { id: '30d', priceUsd: 11, priceRub: 849, durationHours: null, durationDays: 30, sortOrder: 7 },
+  { id: '3h', priceUsd: 0.15, priceRub: 8, durationHours: 3, durationDays: null, sortOrder: 1 },
+  { id: '6h', priceUsd: 0.2, priceRub: 11, durationHours: 6, durationDays: null, sortOrder: 2 },
+  { id: '12h', priceUsd: 0.45, priceRub: 22, durationHours: 12, durationDays: null, sortOrder: 3 },
+  { id: '1d', priceUsd: 0.7, priceRub: 32, durationHours: null, durationDays: 1, sortOrder: 4 },
+  { id: '7d', priceUsd: 4.5, priceRub: 210, durationHours: null, durationDays: 7, sortOrder: 5 },
+  { id: '14d', priceUsd: 6.8, priceRub: 320, durationHours: null, durationDays: 14, sortOrder: 6 },
+  { id: '30d', priceUsd: 11, priceRub: 500, durationHours: null, durationDays: 30, sortOrder: 7 },
 ];
 
 export const topupAmountsRub = [100, 300, 500, 1000, 2000] as const;
